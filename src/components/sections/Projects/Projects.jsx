@@ -1,27 +1,7 @@
 import Container from "../../layout/Container/Container";
 import Section from "../../layout/Section/Section";
 import styles from "./Projects.module.css";
-import imsImage from "../../../assets/projects/ims.png";
-
-const projects = [
-  {
-    title: "Institute Management System",
-    image: imsImage,
-    description:
-      "Built a full-stack Institute Management System featuring role-based authentication, student and faculty management, course administration, and secure REST APIs using Spring Boot, React, JWT, Hibernate, and MySQL.",
-    technologies: [
-      "Java",
-      "Spring Boot",
-      "React",
-      "MySQL",
-      "Spring Security",
-      "JWT",
-      "Hibernate",
-    ],
-    github: "#",
-    demo: "#",
-  },
-];
+import { projects } from "../../../Data/projects";
 
 function Projects() {
   return (

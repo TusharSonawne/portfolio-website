@@ -9,6 +9,8 @@ import {
   FaMapMarkerAlt,
 } from "react-icons/fa";
 
+import {contact} from "../../../Data/contact";
+
 function Contact() {
   return (
     <Section id="contact">
@@ -28,7 +30,7 @@ function Contact() {
 
             <div className={styles.contactItem}>
               <FaEnvelope />
-              <a href="mailto:sonawnetushar29@gmail.com">
+              <a href={`mailto:${contact.email}`}>
                 sonawnetushar29@gmail.com
               </a>
             </div>
@@ -36,7 +38,7 @@ function Contact() {
             <div className={styles.contactItem}>
               <FaLinkedin />
               <a
-                href="https://www.linkedin.com/in/tushar-sonawane-a34835158/"
+                href={`${contact.linkedin}`}
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -47,7 +49,7 @@ function Contact() {
             <div className={styles.contactItem}>
               <FaGithub />
               <a
-                href="https://github.com/TusharSonawne"
+                href={`${contact.github}`}
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -57,11 +59,11 @@ function Contact() {
 
             <div className={styles.contactItem}>
               <FaMapMarkerAlt />
-              <span>Pune, Maharashtra</span>
+              <span>{`${contact.location}`}</span>
             </div>
 
             <a
-              href="mailto:sonawnetushar29@gmail.com"
+              href={`mailto:${contact.email}`}
               className={styles.emailButton}
             >
               Get In Touch

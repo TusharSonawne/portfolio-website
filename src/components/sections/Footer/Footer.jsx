@@ -7,6 +7,8 @@ import {
   FaEnvelope,
 } from "react-icons/fa";
 
+import {social} from "../../../Data/social";
+
 function Footer() {
   return (
     <footer className={styles.footer}>
@@ -44,7 +46,7 @@ function Footer() {
           <div className={styles.socials}>
 
             <a
-              href="https://github.com/TusharSonawne"
+              href={`${social.github}`}
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -52,14 +54,14 @@ function Footer() {
             </a>
 
             <a
-              href="https://www.linkedin.com/in/tushar-sonawane-a34835158/"
+              href={`${social.linkedin}`}
               target="_blank"
               rel="noopener noreferrer"
             >
               <FaLinkedin />
             </a>
 
-            <a href="mailto:sonawnetushar29@gmail.com">
+            <a href={`mailto:${social.email}`}>
               <FaEnvelope />
             </a>
 
