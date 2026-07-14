@@ -5,6 +5,7 @@ import Projects from "./components/sections/Projects/Projects";
 import About from "./components/sections/About/About";
 import Education from "./components/sections/Education/Education";
 import Contact from "./components/sections/Contact/Contact";
+import Footer from "./components/sections/Footer/Footer";
 
 function App() {
   return (
@@ -16,6 +17,7 @@ function App() {
       <About/>
       <Education/>
       <Contact/>
+      <Footer/>
     </>
   );
 }
